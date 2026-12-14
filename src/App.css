@@ -1,0 +1,57 @@
+.site-header { background: #fff; border-bottom: 1px solid #e3eae6; }
+.header-inner { max-width: 1160px; margin: auto; padding: 21px 30px; display: flex; justify-content: space-between; align-items: center; }
+.brand { color: #173c38; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; text-decoration: none; letter-spacing: -.5px; }
+.brand span { color: #3d8b76; }
+.header-note { color: #788a85; font-size: 13px; }
+.page { max-width: 1160px; margin: auto; padding: 58px 30px 24px; }
+.intro { margin-bottom: 35px; }
+.eyebrow { color: #3d8b76; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 10px; font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(36px, 5vw, 48px); font-weight: 400; letter-spacing: -.025em; }
+.intro > p:last-child { color: #647975; font-size: 16px; margin-bottom: 0; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr); gap: 24px; align-items: start; }
+.card { background: #fff; border: 1px solid #e1eae5; border-radius: 12px; box-shadow: 0 4px 20px #173c3808; }
+.calculator, .result-card { padding: 30px; }
+.section-heading { margin-bottom: 27px; }
+.section-heading > div { display: flex; align-items: center; gap: 10px; }
+.section-heading h2, .guide h2 { font-size: 17px; margin: 0; }
+.section-heading p { color: #82918d; font-size: 13px; margin: 9px 0 0 37px; }
+.step { display: inline-grid; place-items: center; width: 27px; height: 27px; background: #e8f4ee; color: #39836c; border-radius: 7px; font-size: 11px; font-weight: 700; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 23px 18px; }
+label { color: #344c48; font-size: 13px; font-weight: 700; }
+.notation { color: #8ca09a; font-weight: 500; margin-left: 3px; }
+input, select { display: block; width: 100%; height: 47px; margin-top: 9px; padding: 0 12px; border: 1px solid #dce5e0; border-radius: 6px; background: #fff; color: #253f3a; font-size: 14px; }
+input::placeholder { color: #a7b5af; }
+input:focus, select:focus { border-color: #3d8b76; }
+button { display: flex; justify-content: center; align-items: center; gap: 12px; width: 100%; margin-top: 30px; border: 0; border-radius: 6px; padding: 14px; background: #26765f; color: white; font-size: 14px; font-weight: 700; }
+button:hover { background: #1b604d; }
+.error { margin: 20px 0 0; color: #a43232; font-size: 13px; line-height: 1.5; }
+.sidebar { display: grid; gap: 20px; }
+.empty-result { padding: 25px 0 30px; text-align: center; color: #647975; }
+.empty-result > span { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-bottom: 16px; background: #f0f7f3; color: #75a797; border-radius: 50%; font-family: Georgia, serif; font-size: 30px; }
+.empty-result p { margin-bottom: 7px; color: #405b53; font-size: 14px; font-weight: 700; }
+.empty-result small { color: #8a9b95; font-size: 12px; }
+.hypotheses, .standard-error, .result-note { color: #647975; font-size: 13px; line-height: 1.6; }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 12px; }
+.metrics div { padding: 15px; background: #f4f8f5; border-radius: 7px; }
+.metrics span, .metrics strong { display: block; }
+.metrics span { color: #728780; font-size: 12px; }
+.metrics strong { margin-top: 5px; color: #245c4b; font-size: 24px; overflow-wrap: anywhere; }
+.decision { margin: 18px 0; padding: 15px; border-left: 3px solid #438d73; background: #edf7f1; font-size: 14px; line-height: 1.5; }
+.decision p { margin: 6px 0 0; color: #506d61; font-size: 13px; }
+.result-note { margin-bottom: 0; }
+.guide { padding: 23px 25px; border: 1px solid #e9e4d7; border-radius: 10px; background: #faf8f1; }
+.guide h2 { margin-bottom: 10px; color: #675c43; font-size: 14px; }
+.guide p { margin-bottom: 9px; color: #827a69; font-size: 13px; line-height: 1.6; }
+.guide p:last-child { margin-bottom: 0; }
+footer { padding-top: 40px; color: #9aaba3; font-size: 12px; text-align: center; }
+@media (max-width: 760px) {
+  .page { padding: 38px 20px 24px; }
+  .header-inner { padding: 18px 20px; }
+  .header-note { display: none; }
+  .layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .calculator, .result-card { padding: 23px; }
+  .fields { grid-template-columns: 1fr; }
+}
